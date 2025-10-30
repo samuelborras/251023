@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --fondo: #f3f4f6;
+  --texto: #111827;
+
+  /* Botones */
+  --btn-bg: #111827;
+  --btn-text: #ffffff;
+  --btn-border: transparent;
+  --btn-hover-bg: #1f2937;
+  --btn-hover-border: transparent;
+  --btn-active-bg: #0b1220;
+  --btn-shadow: 0 6px 14px rgba(17, 24, 39, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+/* Estructura para pegar el footer abajo sin position fixed */
+.tarjeta {
+  min-height: 100vh;
+  width: 100vw;
+  background: rgb(255, 157, 157);
+  display: flex;
+  flex-direction: column;
+}
+
+#barra-controles {
+  display: flex;
+  gap: .5rem;
+  margin: 1em;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Botones mejorados */
+.btn {
+  padding: .6rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: .2px;
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, border-color .15s ease;
+  will-change: transform;
+}
+
+.btn:hover {
+  background: var(--btn-hover-bg);
+  border-color: var(--btn-hover-border);
+  transform: translateY(-1px);
+  box-shadow: var(--btn-shadow);
+}
+
+.btn:active {
+  background: var(--btn-active-bg);
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.btn:focus-visible {
+  outline: 3px solid #93c5fd; /* anillo accesible */
+  outline-offset: 2px;
+}
+
+/* Respeta usuarios con motion reducido */
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none; }
+}
+
+/* El lienzo crece y empuja el footer hacia abajo */
+#contenedor-p5 {
+  width: 100%;
+  flex: 1;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 4rem);
+  margin: 1rem auto 0.5rem;
+}
+
+/* Footer inferior */
+.pie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  padding: .9rem 1rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  border-top: 1px solid rgba(17, 24, 39, 0.15);
+  font-size: .95rem;
+}
+
+.pie kbd {
+  background: #fff;
+  border: 1px solid rgba(17, 24, 39, 0.2);
+  border-radius: 6px;
+  padding: 0 .35rem;
+  font-weight: 700;
+  font-size: .85em;
+  box-shadow: 0 1px 0 rgba(0,0,0,.06);
+}

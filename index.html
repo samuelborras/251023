@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Póster generativo MPC</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <main class="tarjeta">
+    <h1>Póster generativo molón</h1>
+
+    <div id="barra-controles">
+      <button id="botonCambiarPaleta" class="btn">Cambiar paleta</button>
+      <button id="botonLimpiar" class="btn">Limpiar</button>
+      <button id="botonGuardar" class="btn">Guardar PNG</button>
+    </div>
+
+    <div id="contenedor-p5"></div>
+
+    <!-- Texto inferior -->
+    <footer class="pie">
+      Fet amb <strong>p5.js</strong> · Fes click <kbd>B</kbd> per alternar borrat, <kbd>M</kbd> mode multiplicar i <kbd>S</kbd> per a guardar
+    </footer>
+  </main>
+
+  <!-- p5 por CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js">
+ </script>
+  <script
+  src="https://cdn.jsdelivr.net/npm/p5@1.11.9/lib/addons/p5.sound.min.js">
+  </script>
+  <script src="sketch.js"></script>
+</body>
+</html>
